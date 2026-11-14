@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Mała Osadka – polski serwer survival Minecraft | Start 6.11, 18:00</title>
-<meta name="description" content="Polski survival na Minecraft Java 26.3. Start: piątek 6.11.2026, 18:00. Prace, chronione działki, uczciwa ekonomia i 30 graczy. IP: mc.mala-osadka.pl">
+<title>Mała Osadka – polski serwer survival Minecraft Java 26.3</title>
+<meta name="description" content="Polski survival na Minecraft Java 26.3, działa od 6.11.2026. Prace, chronione działki, wspólne misje, uczciwa ekonomia i 30 graczy. IP: mc.mala-osadka.pl">
 <link rel="canonical" href="https://mala-osadka.pl/">
 <meta name="theme-color" content="#141d33">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
@@ -14,14 +14,14 @@
 <meta property="og:locale" content="pl_PL">
 <meta property="og:site_name" content="Mała Osadka">
 <meta property="og:url" content="https://mala-osadka.pl/">
-<meta property="og:title" content="Mała Osadka – nowy survival startuje 6.11 o 18:00">
-<meta property="og:description" content="Prace, chronione działki i uczciwa ekonomia. Maksymalnie 30 graczy. Konkurs: 2× Minecraft Java do 22.11.2026. IP: mc.mala-osadka.pl">
+<meta property="og:title" content="Mała Osadka – polski survival: prace, działki i wspólne misje">
+<meta property="og:description" content="Prace, chronione działki, wspólne misje i uczciwa ekonomia. Maksymalnie 30 graczy. Konkurs: 2× Minecraft Java do 22.11.2026. IP: mc.mala-osadka.pl">
 <meta property="og:image" content="https://mala-osadka.pl/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Lobby Małej Osadki o zachodzie słońca, logo serwera i data startu 6.11, 18:00">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Mała Osadka – nowy survival startuje 6.11 o 18:00">
+<meta name="twitter:title" content="Mała Osadka – polski survival: prace, działki i wspólne misje">
 <meta name="twitter:description" content="Prace, chronione działki i uczciwa ekonomia. IP: mc.mala-osadka.pl">
 <meta name="twitter:image" content="https://mala-osadka.pl/img/og.jpg">
 
@@ -209,6 +209,7 @@ section{padding-block:clamp(56px,9vw,104px)}
 .day span{color:var(--muted);font-size:.95rem}
 .day strong{font:800 1.35rem/1 var(--body);font-variant-numeric:tabular-nums;color:var(--accent);text-align:right}
 .day.hot{background:var(--sunk)}
+.day strong.txt-r{font-size:1rem}
 @media (max-width:520px){.day{grid-template-columns:1fr auto}.day span{grid-column:1;grid-row:2}.day strong{grid-row:1/3;grid-column:2}}
 .daily{margin-top:28px;display:grid;gap:10px;max-width:760px}
 .daily p{color:var(--muted)}
@@ -342,7 +343,7 @@ footer .brand{color:var(--cream)}
       </figure>
       <div class="txt">
         <h3>Zarabiasz tym, co i tak robisz</h3>
-        <p>Dołączasz do pracy komendą <code>/jobs join</code> i dostajesz pieniądze za zwykłe czynności. Każda praca ma 200 poziomów, a im wyższy poziom, tym lepsza stawka.</p>
+        <p>Pracę wybierasz w menu <code>/praca</code> (albo <code>/jobs join</code>) i dostajesz pieniądze za zwykłe czynności. Możesz mieć do 3 prac naraz. Każda praca ma 200 poziomów, a im wyższy poziom, tym lepsza stawka. Od 25 poziomu dostajesz rangi: Mistrz, Ekspert, Arcymistrz i Legenda.</p>
         <dl class="jobs">
           <div><dt>Górnik</dt><dd>kamień i rudy</dd></div>
           <div><dt>Drwal</dt><dd>ścinanie drzew</dd></div>
@@ -362,11 +363,11 @@ footer .brand{color:var(--cream)}
       </figure>
       <div class="txt">
         <h3>Twoja działka, Twoje zasady</h3>
-        <p>Teren ogradzasz złotą łopatą. Na działce nikt poza Tobą nie postawi bloku, nie otworzy skrzyni i nie zrobi griefu.</p>
+        <p>Postaw pierwszą skrzynię, a wokół niej powstanie Twoja działka. Na działce nikt poza Tobą nie postawi bloku, nie otworzy skrzyni i nie zrobi griefu. Znajomych dodasz komendą <code>/dzialka dodaj nick</code>.</p>
         <ul>
           <li>Na start <b>625 bloków</b>, czyli kwadrat 25 × 25.</li>
-          <li>Za każdą godzinę gry dostajesz <b>100 kolejnych</b>.</li>
-          <li>Resztę dokupisz po <b>15 $ za blok</b>.</li>
+          <li>Działkę powiększasz w <code>/powieksz</code> albo w <code>/sklep</code> → Działka: <b>6 poziomów</b>, aż do <b>60 × 60</b>.</li>
+          <li>Pierwszy poziom kosztuje <b>2500 $</b>, wszystkie razem 66 500 $.</li>
         </ul>
       </div>
     </div>
@@ -381,11 +382,38 @@ footer .brand{color:var(--cream)}
         <h3>Ekonomia, w której nowy gracz nadąża</h3>
         <p>Każdy może zarobić najwyżej <b>6000 $ dziennie</b> z prac (reset o 04:00). Dzięki temu pieniądze nie tracą wartości, a osoby, które dołączą później, nie zostają daleko w tyle.</p>
         <ul>
-          <li>Surowce sprzedajesz w skupie: <code>/sell hand</code>.</li>
-          <li>Możesz otworzyć własny sklep na skrzyni i handlować z innymi.</li>
-          <li>Kosmetyki (kolory nicku, tytuły) kupujesz za pieniądze z gry. Nic nie daje przewagi.</li>
+          <li>Surowce sprzedajesz w skupie: <code>/sell hand</code> albo w menu <code>/sklep</code>. Skup też ma limit 6000 $ na dobę.</li>
+          <li>Z innymi handlujesz na domu aukcyjnym <code>/ah</code> albo we własnym sklepie na skrzyni.</li>
+          <li>Kosmetyki kupujesz za pieniądze z gry: kolor nicku 15 000 $, tytuły od 8 000 $. Nic nie daje przewagi.</li>
         </ul>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="misje">
+  <div class="wrap split">
+    <div class="intro">
+      <p class="kicker">Wspólne misje</p>
+      <h2>Cały serwer gra do jednego celu</h2>
+      <p>Wszyscy gracze razem zbierają surowce do misji serwera. Po jej ukończeniu nagrodę dostaje każdy, na zawsze. Postęp sprawdzisz komendą <code>/misje</code>.</p>
+    </div>
+    <div class="col">
+    <div class="days">
+      <div class="day hot"><b>Teraz</b><span>Diamentowa Gorączka · 1500 diamentów (14.11: 649)</span><strong class="txt-r">/anvil</strong></div>
+      <div class="day"><b>11.11</b><span>Żniwa Osady · 500 pszenicy</span><strong class="txt-r">drugi /sethome</strong></div>
+      <div class="day"><b>10.11</b><span>Drwale Osady · 4000 kłód</span><strong class="txt-r">skup 6000 $/dobę</strong></div>
+      <div class="day"><b>9.11</b><span>Kamienne Fundamenty · 15&nbsp;000 kamienia</span><strong class="txt-r">/enderchest</strong></div>
+    </div>
+
+    <div class="daily">
+      <h3>Misje dzienne i tygodniowe</h3>
+      <p>W <code>/misje</code> czekają też Twoje własne zadania: 3 dzienne po 150–300 $ i 3 tygodniowe po 1000–1500 $, a za komplet tygodniowych jeszcze 500 $. Nieodebrane nagrody przepadają o 04:00.</p>
+    </div>
+    <div class="daily">
+      <h3>A poza tym</h3>
+      <p>Konkursy wędkarskie z nagrodami do 6000 $, zgadywanka na czacie (300 $ za słowo), <code>/otchlan</code> z przedmiotami zebranymi z ziemi i <code>/tpa</code> do znajomych.</p>
+    </div>
     </div>
   </div>
 </section>
@@ -428,14 +456,15 @@ footer .brand{color:var(--cream)}
     </div>
     <div class="col">
     <div class="days">
-      <div class="day hot"><b>Pon – pt</b><span>19:00–20:00 · Happy Hour</span><strong>x2</strong></div>
-      <div class="day"><b>Piątek</b><span>18:00–19:00 i 20:00–24:00</span><strong>x1,25</strong></div>
-      <div class="day"><b>Sob – nd</b><span>cały dzień · Happy Weekend</span><strong>x1,25</strong></div>
+      <div class="day hot"><b>Pon – pt</b><span>18:30–20:30 · Happy Hour (do tego XP x1,25)</span><strong>x1,5</strong></div>
+      <div class="day"><b>Piątek</b><span>od 20:45 do północy · Happy Weekend</span><strong>x1,25</strong></div>
+      <div class="day"><b>Sobota</b><span>cały dzień · Happy Weekend</span><strong>x1,25</strong></div>
+      <div class="day"><b>Niedziela</b><span>do 20:45 · Happy Weekend</span><strong>x1,25</strong></div>
     </div>
 
     <div class="daily">
       <h3>Codzienna nagroda</h3>
-      <p>Raz dziennie, po 10 minutach gry, wpisz <code>/nagroda</code> i zakręć kołem. Im dłuższa seria dni, tym lepsze szanse. Siódmego dnia z rzędu masz gwarantowaną co najmniej rzadką nagrodę, nawet 20 000 $.</p>
+      <p>Raz dziennie, po 10 minutach gry, wpisz <code>/nagroda</code> i zakręć kołem. Im dłuższa seria dni, tym lepsze szanse. Siódmego dnia z rzędu masz gwarantowaną co najmniej rzadką nagrodę, nawet 12 000 $. Za 30 dni serii dostajesz 15 000 $ i rangę [Wierny], a za połączenie konta z Discordem (<code>/discord link</code>) jednorazowo 2000 $.</p>
     </div>
 
     <div style="margin-top:20px">
@@ -443,7 +472,7 @@ footer .brand{color:var(--cream)}
         <summary>Jak łączą się bonusy</summary>
         <div class="det">
           <ul>
-            <li>Bonus z <code>/nagroda</code> (+25% na 45 minut) <b>dodaje się</b> do Happy Hour i Happy Weekend. W Happy Hour masz więc x2,25.</li>
+            <li>Bonus z <code>/nagroda</code> (+25% na 45 minut) <b>dodaje się</b> do Happy Hour i Happy Weekend. W Happy Hour masz więc x1,75.</li>
             <li>Dzienny limit zarobków (6000 $, reset o 04:00) obowiązuje także podczas bonusów.</li>
             <li>W weekend jest też większy dzienny limit doświadczenia z prac. Przydaje się w konkursie na 40 poziom.</li>
           </ul>
@@ -474,9 +503,9 @@ footer .brand{color:var(--cream)}
         <div class="det">
           <ul>
             <li><b>Zwykła:</b> 500 $</li>
-            <li><b class="t1">Niezwykła:</b> 1500 $ albo bonus +25% do zarobków na 2 godziny</li>
-            <li><b class="t2">Rzadka:</b> 5000 $ albo kolor nicku do wyboru w <code>/kolory</code></li>
-            <li><b class="t3">Legendarna:</b> 20 000 $ albo 10 000 $ i bonus +25% na 6 godzin</li>
+            <li><b class="t1">Niezwykła:</b> 1200 $ albo bonus +25% do zarobków na 2 godziny</li>
+            <li><b class="t2">Rzadka:</b> 3000 $ albo kolor nicku do wyboru w <code>/kolory</code></li>
+            <li><b class="t3">Legendarna:</b> 12 000 $ albo 8000 $ i bonus +25% na 2 godziny</li>
           </ul>
         </div>
       </details>
@@ -510,7 +539,7 @@ footer .brand{color:var(--cream)}
       <li>
         <div>
           <h3>Wybierz pracę i miejsce na dom</h3>
-          <p><code>/jobs join</code> wybiera pracę, <code>/rtp</code> przenosi Cię w losowe miejsce świata, a <code>/sethome</code> zapisuje Twój dom. Po 10 minutach odbierz <code>/nagroda</code>.</p>
+          <p><code>/kit gracz</code> daje darmowy zestaw startowy (narzędzia, jedzenie i skrzynię na działkę). <code>/praca</code> wybiera pracę, <code>/rtp</code> przenosi Cię w losowe miejsce świata, a <code>/sethome</code> zapisuje Twój dom. Po 10 minutach odbierz <code>/nagroda</code>.</p>
         </div>
       </li>
     </ol>
