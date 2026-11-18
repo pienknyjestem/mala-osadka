@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Mała Osadka – polski serwer survival, Minecraft Java 26.3</title>
-<meta name="description" content="Polski survival na Minecraft Java 26.3. Prace, chronione działki, wspólne misje i ekonomia z dziennym limitem. Najwyżej 30 graczy. IP: mc.mala-osadka.pl">
+<meta name="description" content="Polski survival na Minecraft Java 26.3. Prace, chronione działki, wspólne i fabularne misje, klucze z nagrodami i ekonomia z dziennym limitem. Najwyżej 30 graczy. IP: mc.mala-osadka.pl">
 <link rel="canonical" href="https://mala-osadka.pl/">
 <meta name="theme-color" content="#eef0ec" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111412" media="(prefers-color-scheme: dark)">
@@ -14,8 +14,8 @@
 <meta property="og:locale" content="pl_PL">
 <meta property="og:site_name" content="Mała Osadka">
 <meta property="og:url" content="https://mala-osadka.pl/">
-<meta property="og:title" content="Mała Osadka – polski survival: prace, działki i wspólne misje">
-<meta property="og:description" content="Prace, chronione działki, wspólne misje i ekonomia z dziennym limitem. Najwyżej 30 graczy. IP: mc.mala-osadka.pl">
+<meta property="og:title" content="Mała Osadka – polski survival: prace, działki, misje i fabuła">
+<meta property="og:description" content="Prace, chronione działki, wspólne i fabularne misje, klucze z nagrodami i ekonomia z dziennym limitem. Najwyżej 30 graczy. IP: mc.mala-osadka.pl">
 <meta property="og:image" content="https://mala-osadka.pl/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -258,7 +258,7 @@ footer p:last-child{margin-left:auto}
   <div class="wrap">
     <a class="brand" href="#"><img src="img/logo-192.png" width="28" height="28" alt="">Mała Osadka</a>
     <nav class="nav" aria-label="Sekcje">
-      <a href="#gra">Jak się gra</a><a href="#bonusy">Bonusy</a><a href="#misje">Misje</a><a href="#konkurs">Konkurs</a><a href="#dolacz">Dołącz</a>
+      <a href="#gra">Jak się gra</a><a href="#bonusy">Bonusy</a><a href="#misje">Misje</a><a href="#fabula">Fabuła</a><a href="#konkurs">Konkurs</a><a href="#dolacz">Dołącz</a>
     </nav>
     <p class="status" id="status"><i></i><span id="status-t">Sprawdzam serwer…</span></p>
   </div>
@@ -344,7 +344,7 @@ footer p:last-child{margin-left:auto}
           <tr><th>Pierwszy poziom</th><td class="r">2 500 $</td></tr>
           <tr><th>Wszystkie poziomy</th><td class="r">66 500 $</td></tr>
         </table>
-        <p class="note">Powiększasz w <code>/powieksz</code> albo w <code>/sklep</code> → Działka.</p>
+        <p class="note">Powiększasz w <code>/powieksz</code> albo w <code>/sklep</code> → Działka. Drugą działkę (100 000 $, też do 60 × 60) odblokuje wspólna misja Żelazna Osada.</p>
       </div>
     </div>
 
@@ -444,14 +444,15 @@ footer p:last-child{margin-left:auto}
     <div class="mission">
       <div class="goal">
         <p class="label">Teraz trwa</p>
-        <h3>Diamentowa Gorączka</h3>
-        <p class="count"><b>1 442</b><span>z 1 500 diamentów wykopanych z rud</span></p>
-        <div class="meter" role="img" aria-label="96 procent"><i style="width:96.1%"></i></div>
-        <p>Nagroda dla wszystkich: komenda <code>/anvil</code> na zawsze. <span class="label">Stan na 15.11.</span></p>
+        <h3>Żelazna Osada</h3>
+        <p class="count"><b>1 251</b><span>z 3 500 surowego żelaza z rud (Fortune się liczy)</span></p>
+        <div class="meter" role="img" aria-label="36 procent"><i style="width:35.7%"></i></div>
+        <p>Nagroda dla wszystkich: możliwość kupienia <b>drugiej działki</b> w <code>/sklep</code> → Działka za 100 000 $, z własnymi 6 poziomami do 60 × 60. <span class="label">Stan na 18.11.</span></p>
       </div>
       <div>
         <p class="label" style="margin-bottom:10px">Ukończone</p>
         <ol class="log">
+          <li><time>16.11</time><b>Diamentowa Gorączka</b><small>1 500 diamentów · nagroda: <code>/anvil</code></small></li>
           <li><time>11.11</time><b>Żniwa Osady</b><small>500 pszenicy · nagroda: drugi <code>/sethome</code></small></li>
           <li><time>10.11</time><b>Drwale Osady</b><small>4 000 kłód · nagroda: skup do 6 000 $ na dobę</small></li>
           <li><time>9.11</time><b>Kamienne Fundamenty</b><small>15 000 kamienia · nagroda: <code>/enderchest</code></small></li>
@@ -461,8 +462,45 @@ footer p:last-child{margin-left:auto}
 
     <div class="extra">
       <div><h3>Misje własne</h3><p>3 dzienne zadania po 150–300 $ i 3 tygodniowe po 1 000–1 500 $, a za komplet tygodniowych jeszcze 500 $. Nieodebrane przepadają o 04:00.</p></div>
-      <div><h3>Konkursy</h3><p>Wieczorne konkursy z nagrodami pieniężnymi: wędkarskie, drwali, diamentowe. Wyniki na żywo w tabeli po prawej stronie ekranu.</p></div>
-      <div><h3>Drobiazgi</h3><p>Zgadywanka na czacie (300 $ za słowo), <code>/otchlan</code> z przedmiotami zebranymi z ziemi i <code>/tpa</code> do znajomych.</p></div>
+      <div><h3>Konkursy</h3><p>Wieczorne konkursy z nagrodami pieniężnymi: wędkarskie, drwali, diamentowe, kamienia i potworów. Wyniki na żywo w tabeli po prawej stronie ekranu.</p></div>
+      <div><h3>Drobiazgi</h3><p>Zgadywanka na czacie (300 $ za słowo), <code>/otchlan</code> z przedmiotami zebranymi z ziemi, <code>/kosz</code>, <code>/smierc</code> (gdzie zginąłeś), <code>/tpa</code> do znajomych i <code>/pomoc</code> na każdy temat.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="fabula" style="background:var(--band)">
+  <div class="wrap">
+    <div class="head">
+      <h2>Kronika Osadnika: misje fabularne za klucze</h2>
+      <p>17 rozdziałów w 6 aktach, od pierwszej kłody aż po End. Robisz je po kolei, każdy raz, a za każdy rozdział dostajesz klucze do losowań. Wpisz <code>/fabula</code>.</p>
+    </div>
+    <div class="extra" style="margin-top:0">
+      <div><h3>Akt I · Początki</h3><p>Przybysz, Pierwszy plon, Noc w osadzie. Drewno, kamień, plony i pierwsze nocne potwory.</p></div>
+      <div><h3>Akt II · W głąb ziemi</h3><p>Żelazne serce, Ogień w kuźni, Głębiny. Żelazo, węgiel, miedź i diamenty.</p></div>
+      <div><h3>Akt III · Za portalem</h3><p>Ogień z dołu, Złoto Netheru, Pradawne szczątki. Finał aktu: <b>Klucz Epicki</b>.</p></div>
+      <div><h3>Akt IV · Morskie opowieści</h3><p>Przystań, Topielcy, Strażnicy głębin. Ryby, topielcy i podwodny monument.</p></div>
+      <div><h3>Akt V · Cienie nad Osadką</h3><p>Szepty z ciemności, Najazd. Endermany, wiedźmy i rozbójnicy.</p></div>
+      <div><h3>Akt VI · Kraniec świata</h3><p>Kraniec świata, Miasto Kresu, Strażnik Osadki. Finał: <b>Klucz Epicki</b> i miano Strażnika Osadki.</p></div>
+    </div>
+    <div class="spread" style="margin-top:clamp(48px,7vw,88px)">
+      <div class="txt">
+        <h3>Klucze <code>/klucze</code></h3>
+        <p>Klucz otwierasz w oknie z ruletką. Wygrane bonusy do prac czekają w schowku, aż sam je włączysz.</p>
+        <table class="tbl">
+          <tr><th>Klucz Zwykły</th><td>250–2 500 $, diamenty, złote jabłka, bonus +25% do prac, szansa na Rzadki</td></tr>
+          <tr><th>Klucz Rzadki</th><td>do 6 000 $, totem, Naprawa, zaklęte jabłko, bonus +50%, szansa na Epicki</td></tr>
+          <tr><th>Klucz Epicki</th><td>do 25 000 $, netheryt, 50 poziomów XP, bonus pracy x2</td></tr>
+        </table>
+      </div>
+      <div class="txt">
+        <h3>Skąd brać klucze</h3>
+        <table class="tbl">
+          <tr><th><code>/fabula</code></th><td>za całą kronikę: 9 zwykłych, 8 rzadkich i 2 epickie</td></tr>
+          <tr><th><code>/losowanie</code></th><td>darmowe losowanie kluczy, wystarczy się zapisać</td></tr>
+          <tr><th><code>/spleef</code></th><td>minigra, zwycięzca dostaje klucz</td></tr>
+        </table>
+        <p class="note">Postęp rozdziału widzisz w <code>/fabula</code>. Postawione bloki, niedojrzałe plony i moby ze spawnerów się nie liczą.</p>
+      </div>
     </div>
   </div>
 </section>
