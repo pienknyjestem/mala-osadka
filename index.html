@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Mała Osadka – polski serwer survival, Minecraft Java 26.3</title>
-<meta name="description" content="Polski survival na Minecraft Java 26.3. Prace, chronione działki, wspólne i fabularne misje, klucze z nagrodami i ekonomia z dziennym limitem. Najwyżej 30 graczy. IP: mc.mala-osadka.pl">
+<title>Mała Osadka – mały serwer Minecraft Survival bez pay2win</title>
+<meta name="description" content="Polski survival bez pay2win dla maksymalnie 30 osób. Załóż chronioną działkę, wybierz pracę i handluj z sąsiadami. Minecraft Java 26.3 • mc.mala-osadka.pl">
 <link rel="canonical" href="https://mala-osadka.pl/">
 <meta name="theme-color" content="#eef0ec" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111412" media="(prefers-color-scheme: dark)">
@@ -14,8 +14,8 @@
 <meta property="og:locale" content="pl_PL">
 <meta property="og:site_name" content="Mała Osadka">
 <meta property="og:url" content="https://mala-osadka.pl/">
-<meta property="og:title" content="Mała Osadka – polski survival: prace, działki, misje i fabuła">
-<meta property="og:description" content="Prace, chronione działki, wspólne i fabularne misje, klucze z nagrodami i ekonomia z dziennym limitem. Najwyżej 30 graczy. IP: mc.mala-osadka.pl">
+<meta property="og:title" content="Mała Osadka – mały serwer Minecraft Survival bez pay2win">
+<meta property="og:description" content="Polski survival bez pay2win dla maksymalnie 30 osób. Załóż chronioną działkę, wybierz pracę i handluj z sąsiadami. Minecraft Java 26.3 • mc.mala-osadka.pl">
 <meta property="og:image" content="https://mala-osadka.pl/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -251,6 +251,16 @@ footer p:last-child{margin-left:auto}
 @media (min-width:761px){.dock{display:none}}
 @media (max-width:760px){footer{padding-bottom:calc(92px + env(safe-area-inset-bottom,0px))}footer p:last-child{margin-left:0}}
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Mała Osadka",
+  "url": "https://mala-osadka.pl/",
+  "inLanguage": "pl",
+  "description": "Polski survival bez pay2win dla maksymalnie 30 osób. Załóż chronioną działkę, wybierz pracę i handluj z sąsiadami. Minecraft Java 26.3 • mc.mala-osadka.pl"
+}
+</script>
 </head>
 <body>
 
@@ -260,7 +270,7 @@ footer p:last-child{margin-left:auto}
     <nav class="nav" aria-label="Sekcje">
       <a href="#gra">Jak się gra</a><a href="#bonusy">Bonusy</a><a href="#misje">Misje</a><a href="#fabula">Fabuła</a><a href="#regulamin">Regulamin</a><a href="#dolacz">Dołącz</a>
     </nav>
-    <p class="status" id="status"><i></i><span id="status-t">Sprawdzam serwer…</span></p>
+    <p class="status" id="status"><i></i><span id="status-t">Minecraft Java</span></p>
   </div>
 </header>
 
@@ -269,7 +279,7 @@ footer p:last-child{margin-left:auto}
   <div class="wrap grid">
     <div>
       <h1>Mały serwer, w&nbsp;którym znasz sąsiadów.</h1>
-      <p class="lead">Polski survival na Minecraft Java. Pracujesz, zarabiasz, kupujesz chronioną działkę i&nbsp;budujesz swój kawałek osady. Najwyżej 30 osób naraz.</p>
+      <p class="lead">Polski survival bez pay2win na Minecraft Java. Gra tu najwyżej 30 osób naraz. Załóż chronioną działkę, wybierz pracę i&nbsp;handluj z&nbsp;sąsiadami.</p>
     </div>
     <div class="join" id="join">
       <p class="label">Adres serwera</p>
@@ -578,15 +588,17 @@ footer p:last-child{margin-left:auto}
 
 <section id="faq" style="padding-top:0">
   <div class="wrap">
-    <div class="head"><h2>Pytania</h2></div>
+    <div class="head"><h2>Pytania o Małą Osadkę</h2></div>
     <div class="two-col">
       <div>
         <details><summary>Czy muszę mieć konto premium?</summary><div class="det"><p>Nie. Wejdziesz z konta premium i non-premium. Konto na serwerze zabezpieczasz własnym hasłem przy pierwszym wejściu.</p></div></details>
         <details><summary>Jaką wersją Minecrafta wejść?</summary><div class="det"><p>Minecraft Java Edition 26.3. Wersja Bedrock (telefony, konsole) nie jest obsługiwana.</p></div></details>
-        <details><summary>Czy coś jest płatne?</summary><div class="det"><p>Nie. Kolory nicku i tytuły kupujesz za pieniądze zarobione w grze (<code>/kosmetyki</code>) i żadne nie dają przewagi.</p></div></details>
+        <details><summary>Czy na serwerze jest pay2win?</summary><div class="det"><p>Nie. Za prawdziwe pieniądze nie kupisz przewagi. Kolory nicku i tytuły kupujesz za pieniądze zarobione w grze (<code>/kosmetyki</code>) i żadne nie dają przewagi.</p></div></details>
       </div>
       <div>
+        <details><summary>Jak założyć pierwszą działkę?</summary><div class="det"><p>Wpisz <code>/rtp</code> i znajdź wolne miejsce. Postaw skrzynię z zestawu startowego, a wokół niej powstanie chroniona działka 25 × 25 bloków. Wpisz <code>/sethome</code>, żeby zapisać położenie domu.</p></div></details>
         <details><summary>Czy ktoś może zniszczyć mój dom?</summary><div class="det"><p>Nie, jeśli stoi na Twojej działce. Działka chroni przed budowaniem, niszczeniem i otwieraniem skrzyń przez innych. Grief i kradzież są zakazane <a href="#regulamin">regulaminem</a>.</p></div></details>
+        <details><summary>Jak budować razem ze znajomym?</summary><div class="det"><p>Na swojej działce wpisz <code>/dzialka dodaj nick</code>. Zamiast <code>nick</code> podaj nazwę gracza, któremu ufasz.</p></div></details>
         <details><summary>Gdzie zgłosić błąd albo gracza?</summary><div class="det"><p>Na <a href="https://discord.gg/NQ6rBTK2Qa" rel="noopener">Discordzie</a>. Tam też ogłaszamy zmiany i wyniki eventów.</p></div></details>
       </div>
     </div>
@@ -597,7 +609,7 @@ footer p:last-child{margin-left:auto}
 <footer>
   <div class="wrap">
     <a class="brand" href="#"><img src="img/logo-192.png" width="28" height="28" alt="">Mała Osadka</a>
-    <p><span class="mono">mc.mala-osadka.pl</span> · <a href="https://discord.gg/NQ6rBTK2Qa" rel="noopener">Discord</a> · <a href="https://minecraft.pl/serwery/mala-osadka" rel="noopener">minecraft.pl</a></p>
+    <p><span class="mono">mc.mala-osadka.pl</span> · <a href="https://discord.gg/NQ6rBTK2Qa" rel="noopener">Discord</a> · <a href="#faq">Pytania</a></p>
     <p>Jesteśmy na <a href="https://minecraft.pl/serwery">minecraft.pl</a>. Zobacz <a href="https://minecraft.pl/serwery/mala-osadka">profil serwera Mała Osadka</a>.</p>
     <p>Nie jesteśmy powiązani z Mojang ani Microsoft.</p>
   </div>
@@ -654,6 +666,7 @@ function status() {
     })
     .catch(function () { document.getElementById("status-t").textContent = ""; });
 }
+document.getElementById("status-t").textContent = "Sprawdzam serwer…";
 status(); setInterval(status, 60000);
 
 // Bonus teraz (czas polski) + znacznik godziny w rozkładzie.
